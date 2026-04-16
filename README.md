@@ -62,6 +62,10 @@
 
 ## 配置说明
 
+### 后端项目
+
+本项目后端代码开源在：[toutiao_backend](https://github.com/wuc3240-svg/toutiao_backend.git)
+
 ### 后端服务地址
 
 新闻、用户、收藏、历史等接口默认请求本地后端服务，基础地址配置在 src/config/api.js 中，默认是 http://127.0.0.1:8000。
